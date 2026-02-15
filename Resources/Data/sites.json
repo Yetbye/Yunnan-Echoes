@@ -1,0 +1,55 @@
+{
+  "sites": [
+    {
+      "name": "大理",
+      "englishName": "Dali",
+      "region": "滇西",
+      "description": "白族文化的摇篮，扎染与三道茶的故乡",
+      "latitude": 25.6870,
+      "longitude": 100.2250,
+      "elements": [
+        {"name": "扎染", "type": "craft", "description": "白族传统印染工艺"},
+        {"name": "三道茶", "type": "craft", "description": "一苦二甜三回味"},
+        {"name": "南诏史", "type": "history", "description": "南诏古国的历史遗迹"}
+      ]
+    },
+    {
+      "name": "哀牢山",
+      "englishName": "Ailao Mountains",
+      "region": "滇中",
+      "description": "哈尼梯田的故乡，彝族火把节的发源地",
+      "latitude": 24.0833,
+      "longitude": 101.0000,
+      "elements": [
+        {"name": "哈尼梯田", "type": "architecture", "description": "千年农耕智慧"},
+        {"name": "火把节", "type": "festival", "description": "彝族最盛大的节日"},
+        {"name": "迁徙古歌", "type": "music", "description": "民族迁徙史诗"}
+      ]
+    },
+    {
+      "name": "建水",
+      "englishName": "Jianshui",
+      "region": "滇南",
+      "description": "纸马版画的传承地，古建筑博物馆",
+      "latitude": 23.6333,
+      "longitude": 102.7833,
+      "elements": [
+        {"name": "纸马版画", "type": "craft", "description": "彝族祈福木刻艺术"},
+        {"name": "文庙", "type": "architecture", "description": "云南最大的孔庙"},
+        {"name": "紫陶", "type": "craft", "description": "中国四大名陶之一"}
+      ]
+    },
+    {
+      "name": "鹤庆",
+      "englishName": "Heqing",
+      "region": "滇西",
+      "description": "白族油纸伞的故乡，银器工艺之乡",
+      "latitude": 26.5597,
+      "longitude": 100.1761,
+      "elements": [
+        {"name": "油纸伞", "type": "craft", "description": "72道工序的匠心传承"},
+        {"name": "银器", "type": "craft", "description": "千年银饰锻造技艺"}
+      ]
+    }
+  ]
+}

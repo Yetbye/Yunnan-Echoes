@@ -1,0 +1,31 @@
+{
+  "themes": [
+    {
+      "id": "blessing",
+      "name": "祈福",
+      "englishName": "Blessing",
+      "yiPhrase": "阿普保佑",
+      "yiPronunciation": "A-pu bao-you",
+      "meaning": "祈求祖先庇佑，风调雨顺",
+      "description": "用于祈求家人平安、五谷丰登"
+    },
+    {
+      "id": "warding",
+      "name": "驱邪",
+      "englishName": "Warding Evil",
+      "yiPhrase": "尼木苏",
+      "yiPronunciation": "Ni-mu-su",
+      "meaning": "驱除邪祟，保佑平安",
+      "description": "用于驱除病痛和厄运"
+    },
+    {
+      "id": "harvest",
+      "name": "庆丰",
+      "englishName": "Harvest",
+      "yiPhrase": "兹莫格尼",
+      "yiPronunciation": "Zi-mo-ge-ni",
+      "meaning": "庆祝丰收，感恩大地",
+      "description": "用于庆祝丰收和感谢自然"
+    }
+  ]
+}

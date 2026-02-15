@@ -1,0 +1,39 @@
+{
+  "patterns": [
+    {
+      "id": "butterfly",
+      "name": "蝴蝶",
+      "englishName": "Butterfly",
+      "meaning": "爱情与自由",
+      "color": "E91E63"
+    },
+    {
+      "id": "camellia",
+      "name": "山茶花",
+      "englishName": "Camellia",
+      "meaning": "坚韧与高洁",
+      "color": "C62828"
+    },
+    {
+      "id": "dragon",
+      "name": "云龙",
+      "englishName": "Cloud Dragon",
+      "meaning": "护佑与祥瑞",
+      "color": "FFB300"
+    },
+    {
+      "id": "plum",
+      "name": "梅花",
+      "englishName": "Plum Blossom",
+      "meaning": "傲骨与希望",
+      "color": "E91E63"
+    },
+    {
+      "id": "fishLotus",
+      "name": "鱼戏莲",
+      "englishName": "Fish & Lotus",
+      "meaning": "富足与和谐",
+      "color": "1976D2"
+    }
+  ]
+}
